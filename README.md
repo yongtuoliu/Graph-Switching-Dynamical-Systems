@@ -1,8 +1,10 @@
+
+
 # Graph-Switching-Dynamical-Systems
 
 This is the official code repository for the papers **"Graph Switching Dynamical Systems"** (ICML 2023), by Yongtuo Liu, Sara Magliacane, Miltiadis Kofinas, and Efstratios Gavves.
 
-![System Illustration](https://github.com/yongtuoliu/Graph-Switching-Dynamical-Systems/blob/main/asserts/system.png)
+![System Illustration](https://github.com/yongtuoliu/Graph-Switching-Dynamical-Systems/blob/main/assets/system.png)
 
 ## Requirements
 
@@ -40,4 +42,4 @@ If you use this code or find it otherwise helpful, please consider citing our wo
 
 ### Contact
 
-If you have questions or found a bug, feel free to open a github issue or send a mail to y.liu6@uva.nl. 
+If you have questions or found a bug, feel free to open a github issue or send a mail to y.liu6@uva.nl.
